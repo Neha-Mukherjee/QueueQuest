@@ -1,5 +1,5 @@
 package org.example;
 
-public enum status {
+public enum Status {
     OPEN, IN_PROGRESS, RESOLVED;
 }

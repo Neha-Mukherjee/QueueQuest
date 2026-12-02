@@ -1,6 +1,6 @@
 package org.example;
 
-public enum department {
+public enum Department {
     SUPPORT,
     FACILITIES,
     OPERATIONS;

@@ -1,5 +1,5 @@
 package org.example;
 
-public enum severity {
+public enum Severity {
     CRITICAL, HIGH, MEDIUM, LOW;
 }
