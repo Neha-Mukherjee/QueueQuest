@@ -1,0 +1,7 @@
+ticketId,title,department,severity,createdAt,status,assignee,resolvedAt
+T101,Duplicate id,SUPPORT,MEDIUM,2026-11-23T09:00,OPEN,,
+T201,,SUPPORT,LOW,2026-11-23T09:00,OPEN,,
+T202,Unknown severity,OPERATIONS,URGENT,2026-11-23T09:00,OPEN,,
+T203,Missing resolution time,FACILITIES,HIGH,2026-11-23T09:00,RESOLVED,Ravi,
+T204,Resolved before created,SUPPORT,LOW,2026-11-24T14:00,RESOLVED,Anita,2026-11-24T13:00
+T205,Bad timestamp,OPERATIONS,MEDIUM,2026/11/24 10:00,OPEN,,
